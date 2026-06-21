@@ -61,7 +61,7 @@ return function()
 				Purpose = "Connectivity.Twinge";
 			}
 		)
-		if not Token then 
+		if not Token then
 			print"Please obtain an initial token with the ObtainToken script"
 			cqueues.sleep(3)
 		end
@@ -75,8 +75,8 @@ return function()
 	Twinge.Initialize(Token, StoreToken)
 	Controller:wrap(
 		Bind(
-			Twinge.Routines.TokenManager, 
-			Token, StoreToken 
+			Twinge.Routines.TokenManager,
+			Token, StoreToken
 		)
 	)
 	local DownloadRequests = Heartstrings.Mailbox()

@@ -82,7 +82,7 @@ local function Main()
 								" ",([["%s"]]):format(DJ.String.Escape(Request));
 								" ",([[%u]]):format(LastPosition+1);
 							}
-						) 
+						)
 					end
 					for Response in Server:Invoke(AddCommand) do
 						local Key, Value = Response:GetElement"Key", Response:GetElement"Value"

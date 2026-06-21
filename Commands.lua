@@ -22,7 +22,7 @@ local Commands; Commands = {
 			OutputMailbox:Send{
 				Connection = Connection;
 				Message = Chatter.Command.PRIVMSG(
-					Event.Params[1], 
+					Event.Params[1],
 					Info.Title and Configuration.Format.Song(Info.Artist or "?", Info.Album or "?", Info.Date or "?", Info.Title or "?")
 					or Configuration.Format.File(posix.basename(Info.file):gsub("%[[^]]+]%.opus$",""))
 				);

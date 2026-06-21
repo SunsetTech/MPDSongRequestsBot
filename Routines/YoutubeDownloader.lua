@@ -17,7 +17,7 @@ local function Spawn(Path, Arguments)
 				Out = stdout;
 				Error = stderr;
 			};
-		}, 
+		},
 		function()
 		end
 	), stdin, stdout, stderr
@@ -73,12 +73,12 @@ local function Main(DownloadRequestsMailbox)
 			end
 			Process, stdin, stdout, stderr = Spawn(
 				"yt-dlp", {
-						[[-x]]; 
+						[[-x]];
 						[[--paths]], Roses.Directory.User.Cache"MPDSongRequestsBot";
 						[[-o]], [["%(title)s" - %(channel)s[%(id)s].%(ext)s]];
 						[[--default-search]], [[ytsearch1]];
-						[[--no-playlist]]; 
-						[[--max-downloads]], [[1]]; 
+						[[--no-playlist]];
+						[[--max-downloads]], [[1]];
 						[[--audio-format]], [[opus]];
 						[[--audio-quality]], [[0]];
 						[[--print]], "after_move:%(filepath)s\n%(title)s\n%(channel)s";
